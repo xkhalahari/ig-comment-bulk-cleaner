@@ -5,6 +5,8 @@
 // @description  Seleciona bolinhas circle__outline no Instagram em lote rápido e pausa para exclusão manual / Bulk-select Instagram comment checkboxes on Your Activity and pause for manual deletion / Пакетный выбор галочек комментариев в Instagram «Ваша активность»
 // @author       xkhalahari
 // @license      MIT
+// @contributionURL     https://xkhalahari.github.io/apoio/
+// @contributionAmount  R$ 5,00
 // @homepageURL  https://github.com/xkhalahari/ig-comment-bulk-cleaner
 // @downloadURL  https://raw.githubusercontent.com/xkhalahari/ig-comment-bulk-cleaner/main/ig-comment-bulk-cleaner.user.js
 // @updateURL    https://raw.githubusercontent.com/xkhalahari/ig-comment-bulk-cleaner/main/ig-comment-bulk-cleaner.user.js
